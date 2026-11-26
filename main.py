@@ -27,6 +27,8 @@ LINE = (
     "do so for four hours. Five stars, would watch again."
 )
 
+# Verified by running main.py: entry.txt holds this 116-character line
+# plus one trailing newline (117 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
